@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Processed training artifacts
+data/processed/X_train_processed.pkl
+data/processed/X_test_processed.pkl
+data/processed/y_train.pkl
+data/processed/y_test.pkl
